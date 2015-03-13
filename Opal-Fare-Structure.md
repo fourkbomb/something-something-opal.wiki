@@ -36,7 +36,8 @@ The Opal Day starts at 4.00am and ends at 3.59am.<br />
 The Opal Week starts on Monday at 4.00am and ends at 3.59am on the following Monday.
 
 # Limitations
-Maximum 4 trips in a journey, then the journey starts again
+Maximum 4 trips in a journey, then the journey starts again<br />
+Journeys made after reaching the Daily Travel Cap do not count as paid journeys, so don’t add towards the Weekly Travel Reward.
 
 ## Transfers
 * **Trains**: Transfers only work at the same station, except within the "City" - Central, Museum, St James, Circular Quay, Wynyard, Town Hall, Martin Place and Kings Cross
