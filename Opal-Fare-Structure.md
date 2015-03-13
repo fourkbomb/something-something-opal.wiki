@@ -24,7 +24,7 @@ Group | Day Cap | Week Cap | Airport fee cap
 ------|---------|----------|--------------
 Adult | $15 | $60 | $23
 Concession | $7.50 | $30 | $20.50
-Pensioner | $2.50 | $17.50 <sup>(2.5*7)</sup> | $20.50
+Pensioner | $2.50 | N/A | $20.50
 
 **NB** Sunday has a $2.50 cap for everyone.
 
