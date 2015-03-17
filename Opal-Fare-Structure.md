@@ -1,4 +1,5 @@
 #Trains
+These are by **rail** distance, other ones are as the crow flies.
 Fare Group | 0-10km | 10-20km | 20-35km | 35-65km | 65+km
 -----------|--------|---------|---------|---------|------
 Adult, Peak | $3.38 | $4.20 | $4.82 | $6.46 | $8.30
