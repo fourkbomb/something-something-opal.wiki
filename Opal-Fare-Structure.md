@@ -39,6 +39,7 @@ The Opal Week starts on Monday at 4.00am and ends at 3.59am on the following Mon
 
 Peak periods for **city** trains are: 7am-9am, 4pm-6.30pm weekdays<br />
 Peak periods for **intercity** trains are: 6am-8am, 4pm-6.30pm weekdays<br />
+Off-peak train fares also apply on weekends and public holidays.
 
 # Limitations
 Maximum 4 trips in a journey, then the journey starts again<br />
