@@ -38,7 +38,7 @@ The Opal Day starts at 4.00am and ends at 3.59am.<br />
 The Opal Week starts on Monday at 4.00am and ends at 3.59am on the following Monday.
 
 Peak periods for **city** trains are: 7am-9am, 4pm-6.30pm weekdays<br />
-Peak periods for **intercity** trains are: 6am-8am, 4pm-6.30pm weekdays<br />
+Peak periods for **intercity** trains are: 6am-8am ([exceptions][intercity-peak]), 4pm-6.30pm weekdays<br />
 Off-peak train fares also apply on weekends and public holidays.
 
 # Limitations
@@ -51,3 +51,6 @@ Journeys made after reaching the Daily Travel Cap do not count as paid journeys,
 * **Buses**: Transfers work between any stops
 * **Light Rail**: Transfers work within three stations in either direction of the station
 * **Ferries**: Transfers only work at Circular Quay. Anywhere else starts a new journey.
+
+
+[intercity-peak]: //www.opal.com.au/en/fares-and-benefits/fare_information_train_peak_exceptions/
