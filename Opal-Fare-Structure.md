@@ -42,7 +42,8 @@ Peak periods for **intercity** trains are: 6am-8am, 4pm-6.30pm weekdays<br />
 Off-peak train fares also apply on weekends and public holidays.
 
 # Limitations
-Maximum 4 trips in a journey, then the journey starts again<br />
+The 5th consecutive trip on the same mode of transport starts a new journey.
+
 Journeys made after reaching the Daily Travel Cap do not count as paid journeys, so don’t add towards the Weekly Travel Reward.
 
 ## Transfers
