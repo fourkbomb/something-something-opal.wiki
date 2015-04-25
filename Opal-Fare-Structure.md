@@ -47,7 +47,7 @@ The 5th consecutive trip on the same mode of transport starts a new journey.
 Journeys made after reaching the Daily Travel Cap do not count as paid journeys, so don’t add towards the Weekly Travel Reward.
 
 ## Transfers
-* **Trains**: Transfers only work at the same station, except within the "City" - Central, Museum, St James, Circular Quay, Wynyard, Town Hall, Martin Place and Kings Cross
+* **Trains**: Transfers only work at the same station, except within the City Circle: Central, Museum, St James, Circular Quay, Wynyard, Town Hall, and Martin Place
 * **Buses**: Transfers work between any stops
 * **Light Rail**: Transfers work within three stations in either direction of the station
 * **Ferries**: Transfers only work at Circular Quay. Anywhere else starts a new journey.
