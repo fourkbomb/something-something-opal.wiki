@@ -42,14 +42,14 @@ Peak periods for **intercity** trains are: 6am-8am ([exceptions][intercity-peak]
 Off-peak train fares also apply on weekends and public holidays.
 
 # Limitations
-The 5th consecutive trip on the same mode of transport starts a new journey.
+The 9th consecutive trip on the same mode of transport starts a new journey.
 
 Journeys made after reaching the Daily Travel Cap do not count as paid journeys, so don’t add towards the Weekly Travel Reward.
 
 ## Transfers
-* **Trains**: Transfers only work at the same station, except within the City Circle: Central, Museum, St James, Circular Quay, Wynyard, Town Hall, and Martin Place
+* **Trains**: Transfers work at the nine closest stations (as the crow flies), except within the City Circle: Central, Museum, St James, Circular Quay, Wynyard, Town Hall, and Martin Place
 * **Buses**: Transfers work between any stops
-* **Light Rail**: Transfers work within three stations in either direction of the station
+* **Light Rail**: Transfers work at the nine closest stops (as the crow flies).
 * **Ferries**: Transfers only work at Circular Quay. Anywhere else starts a new journey.
 
 
